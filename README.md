@@ -19,6 +19,8 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 
 [ahmed-agiza/EDAViewer](https://github.com/ahmed-agiza/EDAViewer) - EDAV is a cloud-based open-source viewer for electronic design automation (EDA) design files (LEF, DEF)
 [verilator/rtlmeter](https://github.com/verilator/rtlmeter) - RTLMeter benchmark suite 
+[nazeeh111/SILICONPILOT](https://github.com/nazeeh111/SILICONPILOT) - compiles small neural classifiers into fixed-point Verilog and records FPGA synthesis results
+
 
 ### Modelling
 
